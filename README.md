@@ -109,6 +109,15 @@ Here is the demo video for our paper:
 [![Watch the video](https://img.youtube.com/vi/Dz9ssGQZePw/0.jpg)](https://youtu.be/Dz9ssGQZePw)
 
 
+## Repository information and contacts
+
+The [telesurgery simulator](SurRoL_dVTrainer/) emulates network delay, packet loss, and communication outages. The [analysis scripts](analysis/) measure how these conditions affected participants’ performance in the peg transfer task described in our [ICRA 2026 paper](https://doi.org/10.1109/ICRA57385.2026.11696827).
+
+The co-first authors maintain this repository.
+
+- **Zhaomeng Zhang** — [sus7sv@virginia.edu](mailto:sus7sv@virginia.edu)
+- **Seyed Hamid Reza Roodabeh** — [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
+
 ## Citations
 If you use this dataset and code in your work, please consider citing our paper:
 ```bibtex
