@@ -115,15 +115,17 @@ Here is the demo video for our paper:
 - **Seyed Hamid Reza Roodabeh** (NetFI) · [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
 
 ## Citations
-If you use this dataset and code in your work, please consider citing our paper:
+
+If you use the code or dataset, please cite our [ICRA 2026 paper](https://ieeexplore.ieee.org/abstract/document/11696827).
+
 ```bibtex
-@misc{zhang2026comprehensiveanalysiseffectsnetwork,
-      title={A Comprehensive Analysis of the Effects of Network Quality of Service on Robotic Telesurgery}, 
-      author={Zhaomeng Zhang and Seyed Hamid Reza Roodabeh and Homa Alemzadeh},
-      year={2026},
-      eprint={2603.06824},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2603.06824}, 
+@inproceedings{11696827,
+  author    = {Zhang, Zhaomeng and Roodabeh, Seyed Hamid Reza and Alemzadeh, Homa},
+  title     = {A Comprehensive Analysis of the Effects of Network Quality of Service on Robotic Telesurgery},
+  booktitle = {2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  year      = {2026},
+  pages     = {14145--14152},
+  doi       = {10.1109/ICRA57385.2026.11696827},
+  url       = {https://ieeexplore.ieee.org/abstract/document/11696827}
 }
-``` 
+```
